@@ -39,11 +39,11 @@ A WebGIS platform that combines satellite imagery (Sentinel, VIIRS, FIRMS) with 
 ### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [What Is a Structured Event Record? 26,827 Events From One Month](https://offnadir-delta.com/blog/what-is-a-structured-event-record) <sub>2026-12-16</sub>
 - [Counting Large Ships Inside a Harbour with Sentinel-1: A Prototype We Stopped](https://offnadir-delta.com/blog/counting-ships-in-harbour-sentinel-1) <sub>2026-12-10</sub>
 - [Does Giving AI Structured Event Data Improve Its Answers? Research and 10 Side-by-Side Trials](https://offnadir-delta.com/blog/structured-event-data-ai-forecasting-evidence) <sub>2026-11-13</sub>
 - [Commercial SAR Satellites Compared: ICEYE, Capella, Umbra](https://offnadir-delta.com/blog/commercial-sar-satellite-constellations-compared) <sub>2026-11-12</sub>
-- [EOS LandViewer Alternatives: Free Satellite Image Browsers](https://offnadir-delta.com/blog/eos-landviewer-alternatives) <sub>2026-11-12</sub>
-- [Is There Live Satellite Imagery? How Fast Data Arrives](https://offnadir-delta.com/blog/live-satellite-imagery-data-latency) <sub>2026-11-12</sub><!-- BLOG-POST-LIST:END -->
+- [EOS LandViewer Alternatives: Free Satellite Image Browsers](https://offnadir-delta.com/blog/eos-landviewer-alternatives) <sub>2026-11-12</sub><!-- BLOG-POST-LIST:END -->
 
 ### 📄 Publications & Talks
 
