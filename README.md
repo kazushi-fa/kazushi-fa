@@ -15,10 +15,9 @@
 ---
 
 ### 🛰️ About
-
-- **CTO at [SPACE SHIFT Inc.](https://www.spcsft.com/)** — SAR satellite data analysis & AI-powered satellite intelligence
 - **Ph.D. in Informatics** (Yokohama National University) — research on predicting fishing-vessel activity from satellite nighttime light
 - **Maritime Intelligence** — vessel activity monitoring with SAR, nighttime light, and AIS-free detection approaches
+- **ex-CTO at [SPACE SHIFT Inc.](https://www.spcsft.com/)** — SAR satellite data analysis & AI-powered satellite intelligence
 - Building satellite-intelligence products: SAR / optical analysis, AI pipelines, and **MCP integrations** that let LLM agents query Earth observation data
 - Based in Tokyo area 🇯🇵 · 日本語 / English
 
